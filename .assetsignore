@@ -1,0 +1,12 @@
+# Workers static assets publish the project root. Keep version-control
+# and CI metadata out of the public site. Cloudflare's WAF rule on /.git
+# stays in place; this stops those files from being uploaded at all.
+.git
+.git/**
+**/.git
+**/.git/**
+.github
+.github/**
+.gitignore
+.gitattributes
+.gitmodules

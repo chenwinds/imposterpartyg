@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Imposter Party Game">
+  <rect width="32" height="32" rx="8" fill="#0f1226"/>
+  <rect x="3" y="3" width="26" height="26" rx="7" fill="#1a1f3d"/>
+  <circle cx="14" cy="17" r="7" fill="#ff5d73"/>
+  <circle cx="23" cy="10" r="4" fill="#4ecdc4"/>
+</svg>

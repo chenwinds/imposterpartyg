@@ -4,9 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1032381108569032" crossorigin="anonymous"></script>
-  <title>Imposter Game Words Generator - 100+ Random Word Pairs</title>
-  <meta name="description" content="Free imposter game words generator: get a random civilian-vs-imposter word pair by category and difficulty in one click. Browse 100+ tricky word pairs, or play instantly in your browser.">
+  <title>Imposter Game Words — 100+ Pairs and a Generator</title>
+  <meta name="description" content="Generate a random word pair or browse 100+ imposter game words by category, from easy splits like coffee and tea to pairs that are hard to tell apart.">
   <link rel="canonical" href="https://imposterpartyg.com/imposter-game-words">
+  <meta property="og:site_name" content="Imposter Party Game">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Imposter Game Words — 100+ Pairs and a Generator">
+  <meta property="og:description" content="Random civilian and imposter word pairs by category and difficulty, plus the full list used in the free one-phone game.">
+  <meta property="og:url" content="https://imposterpartyg.com/imposter-game-words">
+  <meta property="og:image" content="https://imposterpartyg.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Imposter Party Game, a free pass-and-play word game on one phone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Imposter Game Words — 100+ Pairs and a Generator">
+  <meta name="twitter:description" content="Random civilian and imposter word pairs by category and difficulty, plus the full list used in the free one-phone game.">
+  <meta name="twitter:image" content="https://imposterpartyg.com/og-image.png">
+  <meta name="twitter:image:alt" content="Imposter Party Game, a free pass-and-play word game on one phone">
+  <meta name="theme-color" content="#0f1226">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <style>
     :root { --bg:#0f1226; --card:#1a1f3d; --accent:#ff5d73; --accent2:#4ecdc4; --text:#eef0ff; --muted:#a3a8c9; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -15,17 +35,21 @@
     header { padding:16px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; border-bottom:1px solid rgba(255,255,255,0.08); }
     .logo { font-weight:800; font-size:1.15rem; color:var(--text); text-decoration:none; }
     .logo span { color:var(--accent); }
-    nav a { color:var(--muted); text-decoration:none; margin-left:16px; font-size:0.95rem; }
+    nav { display:flex; flex-wrap:wrap; gap:6px 14px; }
+    nav a { color:var(--muted); text-decoration:none; font-size:0.95rem; }
     nav a:hover { color:var(--text); }
     main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
     h1 { font-size:1.8rem; line-height:1.25; margin:16px 0 8px; }
     h2 { font-size:1.3rem; margin:32px 0 12px; }
     p { color:#cfd3f0; margin-bottom:12px; }
+    ul { margin:0 0 16px 22px; color:#cfd3f0; }
+    li { margin-bottom:6px; }
     table { width:100%; border-collapse:collapse; margin:12px 0 24px; }
     th, td { text-align:left; padding:10px 12px; border-bottom:1px solid rgba(255,255,255,0.08); }
     th { color:var(--muted); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.5px; }
     td:first-child { font-weight:600; }
-    .cta { display:inline-block; background:var(--accent); color:#fff; border-radius:10px; padding:14px 28px; font-weight:700; text-decoration:none; margin:16px 0; }
+    .cta { display:inline-block; background:var(--accent); color:#fff; border-radius:10px; padding:14px 28px; font-weight:700; text-decoration:none; margin:16px 8px 16px 0; }
+    .cta.secondary { background:transparent; border:2px solid var(--accent2); color:var(--accent2); }
     .cta:hover { filter:brightness(1.1); }
     footer { border-top:1px solid rgba(255,255,255,0.08); padding:24px 16px; text-align:center; color:var(--muted); font-size:0.9rem; }
     footer a { color:var(--muted); margin:0 8px; }
@@ -39,7 +63,7 @@
     .gen-words { font-size:1.5rem; font-weight:800; margin:8px 0 4px; }
     .gen-words .vs { color:var(--muted); font-size:1rem; font-weight:400; margin:0 10px; }
     .gen-diff { display:inline-block; font-size:0.8rem; color:var(--muted); border:1px solid rgba(255,255,255,0.15); border-radius:20px; padding:3px 12px; margin-bottom:12px; }
-    .gen-actions { margin-top:12px; display:flex; gap:10px; justify-content:center; }
+    .gen-actions { margin-top:12px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
     .copy-btn { background:transparent; color:var(--accent2); border:1px solid var(--accent2); border-radius:8px; padding:9px 18px; font-size:0.9rem; cursor:pointer; }
     .copy-btn:hover { background:rgba(78,205,196,0.1); }
   </style>
@@ -49,43 +73,45 @@
     <a class="logo" href="/">Imposter<span>PartyG</span></a>
     <nav>
       <a href="/">Play</a>
+      <a href="/how-to-play-imposter-game">How to Play</a>
+      <a href="/imposter-game-words" aria-current="page">Words</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
     </nav>
   </header>
 
   <main>
-    <h1>Imposter Game Words Generator: 100+ Random Word Pairs</h1>
-    <p>The secret to a great imposter round isn't the players - it's the word pair. Too similar and nobody can tell the imposter apart. Too different and the imposter gets caught in thirty seconds. Use the generator below to get a random pair instantly, or browse all the word pairs we use in our own <a href="/">free online imposter game</a>, organized by category and rated by how evil they are.</p>
+    <h1>Imposter Game Words</h1>
+    <p>A round lives or dies on the pair. If the two words have nothing in common, the imposter is obvious on the first clue. If they are the same word in disguise, nobody can tell the players apart. The list below is the bank inside the <a href="/">free one-phone game</a>: 104 pairs, with a short tech list at the end that you can read aloud yourself.</p>
 
     <div class="generator" id="generator">
-      <h2 style="margin-top:0;">Random word pair generator</h2>
-      <p>Pick a category and difficulty, hit generate, and read the pair out loud - civilians get the first word, the imposter gets the second.</p>
+      <h2 style="margin-top:0;">Random word pair</h2>
+      <p>Pick a category and a difficulty, then generate. For a paper round, give the first word to the civilians and the second word to the imposter. In the phone game either word can be the odd one out, because the game swaps them at random.</p>
       <div class="controls">
-        <select id="genCategory">
+        <select id="genCategory" aria-label="Category">
           <option value="all">All categories</option>
-          <option value="food">Food &amp; Drink</option>
+          <option value="food">Food and drink</option>
           <option value="animals">Animals</option>
           <option value="places">Places</option>
-          <option value="objects">Everyday Objects</option>
-          <option value="sports">Sports &amp; Hobbies</option>
-          <option value="tech">Tech &amp; Internet</option>
+          <option value="objects">Everyday objects</option>
+          <option value="sports">Sports and hobbies</option>
+          <option value="tech">Tech and internet</option>
         </select>
-        <select id="genDifficulty">
+        <select id="genDifficulty" aria-label="Difficulty">
           <option value="all">Any difficulty</option>
           <option value="Easy">Easy</option>
           <option value="Medium">Medium</option>
           <option value="Evil">Evil</option>
         </select>
-        <button class="gen-btn" onclick="generatePair()">Generate word pair</button>
+        <button class="gen-btn" type="button" onclick="generatePair()">Generate word pair</button>
       </div>
       <div class="gen-result" id="genResult">
         <div class="gen-diff" id="genDiff"></div>
         <div class="gen-words"><span id="genCiv"></span><span class="vs">vs</span><span id="genImp"></span></div>
-        <p style="margin:0;">Civilian word: <strong id="genCivLabel"></strong> &middot; Imposter word: <strong id="genImpLabel"></strong></p>
+        <p style="margin:0;">Civilians: <strong id="genCivLabel"></strong> · Imposter: <strong id="genImpLabel"></strong></p>
         <div class="gen-actions">
-          <button class="copy-btn" onclick="copyPair()">Copy pair</button>
-          <button class="gen-btn" onclick="generatePair()">Generate another</button>
+          <button class="copy-btn" type="button" onclick="copyPair()">Copy pair</button>
+          <button class="gen-btn" type="button" onclick="generatePair()">Generate another</button>
         </div>
       </div>
     </div>
@@ -95,37 +121,107 @@
         {c:"Coffee",i:"Tea",d:"Easy",cat:"food"},
         {c:"Burger",i:"Sandwich",d:"Easy",cat:"food"},
         {c:"Sushi",i:"Sashimi",d:"Evil",cat:"food"},
+        {c:"Pizza",i:"Flatbread",d:"Medium",cat:"food"},
+        {c:"Milk",i:"Cream",d:"Medium",cat:"food"},
+        {c:"Apple",i:"Pear",d:"Easy",cat:"food"},
+        {c:"Banana",i:"Plantain",d:"Evil",cat:"food"},
+        {c:"Orange",i:"Tangerine",d:"Evil",cat:"food"},
+        {c:"Chocolate",i:"Fudge",d:"Medium",cat:"food"},
         {c:"Ice Cream",i:"Sorbet",d:"Medium",cat:"food"},
-        {c:"Pancake",i:"Waffle",d:"Medium",cat:"food"},
+        {c:"Pasta",i:"Noodles",d:"Medium",cat:"food"},
+        {c:"Rice",i:"Quinoa",d:"Medium",cat:"food"},
+        {c:"Beer",i:"Cider",d:"Medium",cat:"food"},
         {c:"Wine",i:"Champagne",d:"Evil",cat:"food"},
+        {c:"Cake",i:"Pie",d:"Easy",cat:"food"},
+        {c:"Cookie",i:"Biscuit",d:"Evil",cat:"food"},
+        {c:"Lemon",i:"Lime",d:"Evil",cat:"food"},
         {c:"Strawberry",i:"Raspberry",d:"Medium",cat:"food"},
+        {c:"Pancake",i:"Waffle",d:"Medium",cat:"food"},
+        {c:"Soup",i:"Stew",d:"Medium",cat:"food"},
+        {c:"Steak",i:"Roast Beef",d:"Medium",cat:"food"},
+        {c:"Chicken",i:"Turkey",d:"Medium",cat:"food"},
+        {c:"Hot Dog",i:"Sausage",d:"Medium",cat:"food"},
         {c:"Butter",i:"Margarine",d:"Evil",cat:"food"},
         {c:"Cat",i:"Tiger",d:"Medium",cat:"animals"},
         {c:"Dog",i:"Wolf",d:"Medium",cat:"animals"},
         {c:"Dolphin",i:"Shark",d:"Easy",cat:"animals"},
         {c:"Bee",i:"Wasp",d:"Evil",cat:"animals"},
+        {c:"Horse",i:"Donkey",d:"Easy",cat:"animals"},
+        {c:"Lion",i:"Leopard",d:"Medium",cat:"animals"},
         {c:"Rabbit",i:"Hare",d:"Evil",cat:"animals"},
         {c:"Frog",i:"Toad",d:"Evil",cat:"animals"},
+        {c:"Eagle",i:"Hawk",d:"Evil",cat:"animals"},
+        {c:"Penguin",i:"Puffin",d:"Medium",cat:"animals"},
+        {c:"Snake",i:"Eel",d:"Medium",cat:"animals"},
         {c:"Turtle",i:"Tortoise",d:"Evil",cat:"animals"},
+        {c:"Monkey",i:"Gorilla",d:"Easy",cat:"animals"},
+        {c:"Sheep",i:"Goat",d:"Evil",cat:"animals"},
+        {c:"Mouse",i:"Rat",d:"Evil",cat:"animals"},
+        {c:"Whale",i:"Dolphin",d:"Medium",cat:"animals"},
+        {c:"Butterfly",i:"Moth",d:"Medium",cat:"animals"},
+        {c:"Spider",i:"Scorpion",d:"Easy",cat:"animals"},
         {c:"Crocodile",i:"Alligator",d:"Evil",cat:"animals"},
+        {c:"Owl",i:"Falcon",d:"Medium",cat:"animals"},
         {c:"Beach",i:"Island",d:"Easy",cat:"places"},
         {c:"Library",i:"Bookstore",d:"Medium",cat:"places"},
         {c:"Hospital",i:"Clinic",d:"Medium",cat:"places"},
+        {c:"Airport",i:"Train Station",d:"Easy",cat:"places"},
         {c:"Cinema",i:"Theater",d:"Medium",cat:"places"},
+        {c:"Museum",i:"Gallery",d:"Medium",cat:"places"},
+        {c:"Park",i:"Garden",d:"Evil",cat:"places"},
         {c:"Hotel",i:"Hostel",d:"Easy",cat:"places"},
+        {c:"Restaurant",i:"Cafe",d:"Medium",cat:"places"},
+        {c:"School",i:"University",d:"Medium",cat:"places"},
+        {c:"Gym",i:"Stadium",d:"Easy",cat:"places"},
+        {c:"Church",i:"Temple",d:"Medium",cat:"places"},
+        {c:"Desert",i:"Savanna",d:"Medium",cat:"places"},
+        {c:"Mountain",i:"Hill",d:"Evil",cat:"places"},
+        {c:"River",i:"Canal",d:"Medium",cat:"places"},
+        {c:"Zoo",i:"Safari Park",d:"Medium",cat:"places"},
+        {c:"Mall",i:"Market",d:"Medium",cat:"places"},
         {c:"Castle",i:"Palace",d:"Evil",cat:"places"},
-        {c:"Pen",i:"Pencil",d:"Easy",cat:"objects"},
+        {c:"Farm",i:"Ranch",d:"Medium",cat:"places"},
+        {c:"Harbor",i:"Marina",d:"Evil",cat:"places"},
+        {c:"Umbrella",i:"Parasol",d:"Evil",cat:"objects"},
         {c:"Pillow",i:"Cushion",d:"Medium",cat:"objects"},
+        {c:"Pen",i:"Pencil",d:"Easy",cat:"objects"},
         {c:"Watch",i:"Clock",d:"Easy",cat:"objects"},
+        {c:"Chair",i:"Stool",d:"Medium",cat:"objects"},
+        {c:"Table",i:"Desk",d:"Medium",cat:"objects"},
+        {c:"Shoes",i:"Sneakers",d:"Medium",cat:"objects"},
+        {c:"Hat",i:"Cap",d:"Evil",cat:"objects"},
+        {c:"Mirror",i:"Window",d:"Easy",cat:"objects"},
+        {c:"Key",i:"Keycard",d:"Medium",cat:"objects"},
+        {c:"Bag",i:"Backpack",d:"Medium",cat:"objects"},
+        {c:"Wallet",i:"Purse",d:"Evil",cat:"objects"},
+        {c:"Phone",i:"Tablet",d:"Medium",cat:"objects"},
+        {c:"Camera",i:"Camcorder",d:"Medium",cat:"objects"},
+        {c:"Candle",i:"Flashlight",d:"Easy",cat:"objects"},
+        {c:"Blanket",i:"Quilt",d:"Evil",cat:"objects"},
+        {c:"Knife",i:"Dagger",d:"Medium",cat:"objects"},
+        {c:"Bottle",i:"Flask",d:"Medium",cat:"objects"},
         {c:"Glasses",i:"Sunglasses",d:"Medium",cat:"objects"},
         {c:"Broom",i:"Mop",d:"Easy",cat:"objects"},
-        {c:"Blanket",i:"Quilt",d:"Evil",cat:"objects"},
         {c:"Soccer",i:"Football",d:"Medium",cat:"sports"},
-        {c:"Tennis",i:"Badminton",d:"Easy",cat:"sports"},
+        {c:"Swimming",i:"Diving",d:"Medium",cat:"sports"},
         {c:"Chess",i:"Checkers",d:"Medium",cat:"sports"},
+        {c:"Tennis",i:"Badminton",d:"Easy",cat:"sports"},
+        {c:"Basketball",i:"Volleyball",d:"Easy",cat:"sports"},
+        {c:"Running",i:"Jogging",d:"Evil",cat:"sports"},
         {c:"Skiing",i:"Snowboarding",d:"Medium",cat:"sports"},
+        {c:"Boxing",i:"Wrestling",d:"Medium",cat:"sports"},
+        {c:"Golf",i:"Mini Golf",d:"Easy",cat:"sports"},
+        {c:"Baseball",i:"Cricket",d:"Medium",cat:"sports"},
+        {c:"Cycling",i:"Mountain Biking",d:"Medium",cat:"sports"},
         {c:"Yoga",i:"Pilates",d:"Evil",cat:"sports"},
+        {c:"Surfing",i:"Skateboarding",d:"Medium",cat:"sports"},
+        {c:"Hiking",i:"Trekking",d:"Evil",cat:"sports"},
+        {c:"Fishing",i:"Hunting",d:"Easy",cat:"sports"},
+        {c:"Dancing",i:"Ballet",d:"Medium",cat:"sports"},
         {c:"Karate",i:"Judo",d:"Evil",cat:"sports"},
+        {c:"Rowing",i:"Kayaking",d:"Medium",cat:"sports"},
+        {c:"Archery",i:"Shooting",d:"Medium",cat:"sports"},
+        {c:"Gymnastics",i:"Acrobatics",d:"Evil",cat:"sports"},
         {c:"iPhone",i:"Android phone",d:"Medium",cat:"tech"},
         {c:"Netflix",i:"YouTube",d:"Easy",cat:"tech"},
         {c:"Spotify",i:"Apple Music",d:"Evil",cat:"tech"},
@@ -139,111 +235,209 @@
       function generatePair() {
         const cat = document.getElementById('genCategory').value;
         const diff = document.getElementById('genDifficulty').value;
-        let pool = WORD_PAIRS.filter(p =>
-          (cat === 'all' || p.cat === cat) && (diff === 'all' || p.d === diff)
-        );
-        if (!pool.length) return;
-        if (pool.length > 1 && currentPair) pool = pool.filter(p => p !== currentPair);
+        let pool = WORD_PAIRS.filter(function (p) {
+          return (cat === 'all' || p.cat === cat) && (diff === 'all' || p.d === diff);
+        });
+        const result = document.getElementById('genResult');
+        result.classList.add('show');
+        if (!pool.length) {
+          currentPair = null;
+          document.getElementById('genDiff').textContent = 'No match';
+          document.getElementById('genCiv').textContent = 'No pair';
+          document.getElementById('genImp').textContent = 'in this filter';
+          document.getElementById('genCivLabel').textContent = '—';
+          document.getElementById('genImpLabel').textContent = '—';
+          return;
+        }
+        if (pool.length > 1 && currentPair) {
+          pool = pool.filter(function (p) { return p !== currentPair; });
+        }
         currentPair = pool[Math.floor(Math.random() * pool.length)];
         document.getElementById('genCiv').textContent = currentPair.c;
         document.getElementById('genImp').textContent = currentPair.i;
         document.getElementById('genCivLabel').textContent = currentPair.c;
         document.getElementById('genImpLabel').textContent = currentPair.i;
         document.getElementById('genDiff').textContent = currentPair.d + ' difficulty';
-        document.getElementById('genResult').classList.add('show');
       }
       function copyPair() {
         if (!currentPair) return;
-        const text = 'Imposter game word pair: ' + currentPair.c + ' (civilians) vs ' + currentPair.i + ' (imposter) - ' + currentPair.d;
-        navigator.clipboard.writeText(text).then(() => {
-          const btn = document.querySelector('.copy-btn');
-          btn.textContent = 'Copied!';
-          setTimeout(() => btn.textContent = 'Copy pair', 1500);
-        });
+        const text = 'Imposter game word pair: ' + currentPair.c + ' (civilians) vs ' + currentPair.i + ' (imposter) — ' + currentPair.d;
+        const btn = document.querySelector('.copy-btn');
+        function done() {
+          btn.textContent = 'Copied';
+          setTimeout(function () { btn.textContent = 'Copy pair'; }, 1500);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () {});
+        }
       }
     </script>
 
-    <h2>What makes a good imposter word pair?</h2>
-    <p>The best pairs live in the sweet spot: same category, different specifics. <em>Coffee</em> vs <em>Tea</em> works because both are hot morning drinks - clues like "caffeine" or "mug" fit either word. But <em>Coffee</em> vs <em>Bicycle</em> would be a disaster; the imposter is exposed on the first clue.</p>
-    <p>Pro tip from many chaotic game nights: pairs where one word is a subset of the other (Cat vs Tiger, Wine vs Champagne) are the hardest, because the imposter's clues sound perfectly reasonable until someone says the wrong detail.</p>
+    <h2>What makes a pair work</h2>
+    <p>Both words need to live in the same category and produce the same first clue. Coffee and tea work because "morning" and "mug" fit either one. Coffee and bicycle do not: the imposter is finished as soon as someone says "hot."</p>
+    <p>The hardest pairs are the ones where one word is almost a type of the other. Cat and tiger, wine and champagne, hat and cap. The imposter sounds reasonable until somebody adds a second detail, like stripes, bubbles, or a brim.</p>
+    <ul>
+      <li><strong>Easy:</strong> a normal group splits them in the first round of clues.</li>
+      <li><strong>Medium:</strong> the first clues fit both words. You need a follow-up.</li>
+      <li><strong>Evil:</strong> even a careful clue can describe either word. Use these when the group has played before.</li>
+    </ul>
+    <p>Difficulty here is a judgment about the words, not a score the game calculates. The phone game does not label pairs easy or evil. It just deals one.</p>
 
-    <h2>Food &amp; Drink word pairs</h2>
+    <h2>Playing from the list</h2>
+    <p>You do not need the generator if you are using the phone game. Press Start and it deals a pair from this bank, swapping which word the imposter gets. Use the list when you want to choose the topic, or when one person is the moderator with slips of paper. Write the civilian word once per civilian and the imposter word once, mix them, and deal them face down. The <a href="/how-to-play-imposter-game">rules</a> for clues and voting stay the same. After the clues, the <a href="/imposter-game-questions">questions</a> are what split a medium pair.</p>
+
+    <h2>Food and drink</h2>
+    <p>Hot drinks, snacks, and meals. The evil pairs are the ones a clue like "you eat it" cannot split.</p>
     <table>
-      <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
-      <tr><td>Coffee</td><td>Tea</td><td>Easy</td></tr>
-      <tr><td>Burger</td><td>Sandwich</td><td>Easy</td></tr>
-      <tr><td>Sushi</td><td>Sashimi</td><td>Evil</td></tr>
-      <tr><td>Ice Cream</td><td>Sorbet</td><td>Medium</td></tr>
-      <tr><td>Pancake</td><td>Waffle</td><td>Medium</td></tr>
-      <tr><td>Wine</td><td>Champagne</td><td>Evil</td></tr>
-      <tr><td>Strawberry</td><td>Raspberry</td><td>Medium</td></tr>
-      <tr><td>Butter</td><td>Margarine</td><td>Evil</td></tr>
+    <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
+    <tr><td>Coffee</td><td>Tea</td><td>Easy</td></tr>
+    <tr><td>Burger</td><td>Sandwich</td><td>Easy</td></tr>
+    <tr><td>Sushi</td><td>Sashimi</td><td>Evil</td></tr>
+    <tr><td>Pizza</td><td>Flatbread</td><td>Medium</td></tr>
+    <tr><td>Milk</td><td>Cream</td><td>Medium</td></tr>
+    <tr><td>Apple</td><td>Pear</td><td>Easy</td></tr>
+    <tr><td>Banana</td><td>Plantain</td><td>Evil</td></tr>
+    <tr><td>Orange</td><td>Tangerine</td><td>Evil</td></tr>
+    <tr><td>Chocolate</td><td>Fudge</td><td>Medium</td></tr>
+    <tr><td>Ice Cream</td><td>Sorbet</td><td>Medium</td></tr>
+    <tr><td>Pasta</td><td>Noodles</td><td>Medium</td></tr>
+    <tr><td>Rice</td><td>Quinoa</td><td>Medium</td></tr>
+    <tr><td>Beer</td><td>Cider</td><td>Medium</td></tr>
+    <tr><td>Wine</td><td>Champagne</td><td>Evil</td></tr>
+    <tr><td>Cake</td><td>Pie</td><td>Easy</td></tr>
+    <tr><td>Cookie</td><td>Biscuit</td><td>Evil. In some countries these are the same word, so skip this pair there.</td></tr>
+    <tr><td>Lemon</td><td>Lime</td><td>Evil</td></tr>
+    <tr><td>Strawberry</td><td>Raspberry</td><td>Medium</td></tr>
+    <tr><td>Pancake</td><td>Waffle</td><td>Medium</td></tr>
+    <tr><td>Soup</td><td>Stew</td><td>Medium</td></tr>
+    <tr><td>Steak</td><td>Roast Beef</td><td>Medium</td></tr>
+    <tr><td>Chicken</td><td>Turkey</td><td>Medium</td></tr>
+    <tr><td>Hot Dog</td><td>Sausage</td><td>Medium</td></tr>
+    <tr><td>Butter</td><td>Margarine</td><td>Evil</td></tr>
     </table>
 
-    <h2>Animal word pairs</h2>
+    <h2>Animals</h2>
+    <p>Size and danger split the easy pairs. The evil ones are almost the same animal unless someone knows a real difference.</p>
     <table>
-      <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
-      <tr><td>Cat</td><td>Tiger</td><td>Medium</td></tr>
-      <tr><td>Dog</td><td>Wolf</td><td>Medium</td></tr>
-      <tr><td>Dolphin</td><td>Shark</td><td>Easy</td></tr>
-      <tr><td>Bee</td><td>Wasp</td><td>Evil</td></tr>
-      <tr><td>Rabbit</td><td>Hare</td><td>Evil</td></tr>
-      <tr><td>Frog</td><td>Toad</td><td>Evil</td></tr>
-      <tr><td>Turtle</td><td>Tortoise</td><td>Evil</td></tr>
-      <tr><td>Crocodile</td><td>Alligator</td><td>Evil</td></tr>
+    <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
+    <tr><td>Cat</td><td>Tiger</td><td>Medium</td></tr>
+    <tr><td>Dog</td><td>Wolf</td><td>Medium</td></tr>
+    <tr><td>Dolphin</td><td>Shark</td><td>Easy</td></tr>
+    <tr><td>Bee</td><td>Wasp</td><td>Evil</td></tr>
+    <tr><td>Horse</td><td>Donkey</td><td>Easy</td></tr>
+    <tr><td>Lion</td><td>Leopard</td><td>Medium</td></tr>
+    <tr><td>Rabbit</td><td>Hare</td><td>Evil</td></tr>
+    <tr><td>Frog</td><td>Toad</td><td>Evil</td></tr>
+    <tr><td>Eagle</td><td>Hawk</td><td>Evil</td></tr>
+    <tr><td>Penguin</td><td>Puffin</td><td>Medium</td></tr>
+    <tr><td>Snake</td><td>Eel</td><td>Medium</td></tr>
+    <tr><td>Turtle</td><td>Tortoise</td><td>Evil</td></tr>
+    <tr><td>Monkey</td><td>Gorilla</td><td>Easy</td></tr>
+    <tr><td>Sheep</td><td>Goat</td><td>Evil</td></tr>
+    <tr><td>Mouse</td><td>Rat</td><td>Evil</td></tr>
+    <tr><td>Whale</td><td>Dolphin</td><td>Medium</td></tr>
+    <tr><td>Butterfly</td><td>Moth</td><td>Medium</td></tr>
+    <tr><td>Spider</td><td>Scorpion</td><td>Easy</td></tr>
+    <tr><td>Crocodile</td><td>Alligator</td><td>Evil</td></tr>
+    <tr><td>Owl</td><td>Falcon</td><td>Medium</td></tr>
     </table>
 
-    <h2>Place word pairs</h2>
+    <h2>Places</h2>
+    <p>Ask where a person goes and what they do there. "You visit it" fits every row.</p>
     <table>
-      <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
-      <tr><td>Beach</td><td>Island</td><td>Easy</td></tr>
-      <tr><td>Library</td><td>Bookstore</td><td>Medium</td></tr>
-      <tr><td>Hospital</td><td>Clinic</td><td>Medium</td></tr>
-      <tr><td>Cinema</td><td>Theater</td><td>Medium</td></tr>
-      <tr><td>Hotel</td><td>Hostel</td><td>Easy</td></tr>
-      <tr><td>Castle</td><td>Palace</td><td>Evil</td></tr>
+    <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
+    <tr><td>Beach</td><td>Island</td><td>Easy</td></tr>
+    <tr><td>Library</td><td>Bookstore</td><td>Medium</td></tr>
+    <tr><td>Hospital</td><td>Clinic</td><td>Medium</td></tr>
+    <tr><td>Airport</td><td>Train Station</td><td>Easy</td></tr>
+    <tr><td>Cinema</td><td>Theater</td><td>Medium</td></tr>
+    <tr><td>Museum</td><td>Gallery</td><td>Medium</td></tr>
+    <tr><td>Park</td><td>Garden</td><td>Evil</td></tr>
+    <tr><td>Hotel</td><td>Hostel</td><td>Easy</td></tr>
+    <tr><td>Restaurant</td><td>Cafe</td><td>Medium</td></tr>
+    <tr><td>School</td><td>University</td><td>Medium</td></tr>
+    <tr><td>Gym</td><td>Stadium</td><td>Easy</td></tr>
+    <tr><td>Church</td><td>Temple</td><td>Medium</td></tr>
+    <tr><td>Desert</td><td>Savanna</td><td>Medium</td></tr>
+    <tr><td>Mountain</td><td>Hill</td><td>Evil</td></tr>
+    <tr><td>River</td><td>Canal</td><td>Medium</td></tr>
+    <tr><td>Zoo</td><td>Safari Park</td><td>Medium</td></tr>
+    <tr><td>Mall</td><td>Market</td><td>Medium</td></tr>
+    <tr><td>Castle</td><td>Palace</td><td>Evil</td></tr>
+    <tr><td>Farm</td><td>Ranch</td><td>Medium</td></tr>
+    <tr><td>Harbor</td><td>Marina</td><td>Evil</td></tr>
     </table>
 
-    <h2>Everyday object word pairs</h2>
+    <h2>Everyday objects</h2>
+    <p>Best default category for a mixed age group. Everyone in the room has seen the thing.</p>
     <table>
-      <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
-      <tr><td>Pen</td><td>Pencil</td><td>Easy</td></tr>
-      <tr><td>Pillow</td><td>Cushion</td><td>Medium</td></tr>
-      <tr><td>Watch</td><td>Clock</td><td>Easy</td></tr>
-      <tr><td>Glasses</td><td>Sunglasses</td><td>Medium</td></tr>
-      <tr><td>Broom</td><td>Mop</td><td>Easy</td></tr>
-      <tr><td>Blanket</td><td>Quilt</td><td>Evil</td></tr>
+    <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
+    <tr><td>Umbrella</td><td>Parasol</td><td>Evil</td></tr>
+    <tr><td>Pillow</td><td>Cushion</td><td>Medium</td></tr>
+    <tr><td>Pen</td><td>Pencil</td><td>Easy</td></tr>
+    <tr><td>Watch</td><td>Clock</td><td>Easy</td></tr>
+    <tr><td>Chair</td><td>Stool</td><td>Medium</td></tr>
+    <tr><td>Table</td><td>Desk</td><td>Medium</td></tr>
+    <tr><td>Shoes</td><td>Sneakers</td><td>Medium</td></tr>
+    <tr><td>Hat</td><td>Cap</td><td>Evil</td></tr>
+    <tr><td>Mirror</td><td>Window</td><td>Easy</td></tr>
+    <tr><td>Key</td><td>Keycard</td><td>Medium</td></tr>
+    <tr><td>Bag</td><td>Backpack</td><td>Medium</td></tr>
+    <tr><td>Wallet</td><td>Purse</td><td>Evil</td></tr>
+    <tr><td>Phone</td><td>Tablet</td><td>Medium</td></tr>
+    <tr><td>Camera</td><td>Camcorder</td><td>Medium</td></tr>
+    <tr><td>Candle</td><td>Flashlight</td><td>Easy</td></tr>
+    <tr><td>Blanket</td><td>Quilt</td><td>Evil</td></tr>
+    <tr><td>Knife</td><td>Dagger</td><td>Medium</td></tr>
+    <tr><td>Bottle</td><td>Flask</td><td>Medium</td></tr>
+    <tr><td>Glasses</td><td>Sunglasses</td><td>Medium</td></tr>
+    <tr><td>Broom</td><td>Mop</td><td>Easy</td></tr>
     </table>
 
-    <h2>Sports &amp; hobby word pairs</h2>
+    <h2>Sports and hobbies</h2>
+    <p>Skip a pair if half the table does not know the sport. A confused civilian looks exactly like an imposter.</p>
     <table>
-      <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
-      <tr><td>Soccer</td><td>Football</td><td>Medium (careful: same word in some countries!)</td></tr>
-      <tr><td>Tennis</td><td>Badminton</td><td>Easy</td></tr>
-      <tr><td>Chess</td><td>Checkers</td><td>Medium</td></tr>
-      <tr><td>Skiing</td><td>Snowboarding</td><td>Medium</td></tr>
-      <tr><td>Yoga</td><td>Pilates</td><td>Evil</td></tr>
-      <tr><td>Karate</td><td>Judo</td><td>Evil</td></tr>
+    <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
+    <tr><td>Soccer</td><td>Football</td><td>Medium. In some countries these are the same word, so skip this pair there.</td></tr>
+    <tr><td>Swimming</td><td>Diving</td><td>Medium</td></tr>
+    <tr><td>Chess</td><td>Checkers</td><td>Medium</td></tr>
+    <tr><td>Tennis</td><td>Badminton</td><td>Easy</td></tr>
+    <tr><td>Basketball</td><td>Volleyball</td><td>Easy</td></tr>
+    <tr><td>Running</td><td>Jogging</td><td>Evil</td></tr>
+    <tr><td>Skiing</td><td>Snowboarding</td><td>Medium</td></tr>
+    <tr><td>Boxing</td><td>Wrestling</td><td>Medium</td></tr>
+    <tr><td>Golf</td><td>Mini Golf</td><td>Easy</td></tr>
+    <tr><td>Baseball</td><td>Cricket</td><td>Medium</td></tr>
+    <tr><td>Cycling</td><td>Mountain Biking</td><td>Medium</td></tr>
+    <tr><td>Yoga</td><td>Pilates</td><td>Evil</td></tr>
+    <tr><td>Surfing</td><td>Skateboarding</td><td>Medium</td></tr>
+    <tr><td>Hiking</td><td>Trekking</td><td>Evil</td></tr>
+    <tr><td>Fishing</td><td>Hunting</td><td>Easy</td></tr>
+    <tr><td>Dancing</td><td>Ballet</td><td>Medium</td></tr>
+    <tr><td>Karate</td><td>Judo</td><td>Evil</td></tr>
+    <tr><td>Rowing</td><td>Kayaking</td><td>Medium</td></tr>
+    <tr><td>Archery</td><td>Shooting</td><td>Medium</td></tr>
+    <tr><td>Gymnastics</td><td>Acrobatics</td><td>Evil</td></tr>
     </table>
 
-    <h2>Tech &amp; Internet word pairs</h2>
-    <p>Great for groups who live on their phones. The trap here is brand loyalty - someone always gives a clue like "I use it every day," which describes literally every pair below.</p>
+    <h2>Tech and internet, for a spoken round</h2>
+    <p>These eight pairs are not in the phone game. Read them from this page if the group lives on their phones. The trap is brand loyalty: "I use it every day" describes almost every row.</p>
     <table>
-      <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
-      <tr><td>iPhone</td><td>Android phone</td><td>Medium</td></tr>
-      <tr><td>Netflix</td><td>YouTube</td><td>Easy</td></tr>
-      <tr><td>Spotify</td><td>Apple Music</td><td>Evil</td></tr>
-      <tr><td>PlayStation</td><td>Xbox</td><td>Medium</td></tr>
-      <tr><td>Google</td><td>Bing</td><td>Easy</td></tr>
-      <tr><td>TikTok</td><td>Instagram Reels</td><td>Evil</td></tr>
-      <tr><td>Uber</td><td>Lyft</td><td>Evil</td></tr>
-      <tr><td>Laptop</td><td>Tablet</td><td>Medium</td></tr>
+    <tr><th>Civilian word</th><th>Imposter word</th><th>Difficulty</th></tr>
+    <tr><td>iPhone</td><td>Android phone</td><td>Medium</td></tr>
+    <tr><td>Netflix</td><td>YouTube</td><td>Easy</td></tr>
+    <tr><td>Spotify</td><td>Apple Music</td><td>Evil</td></tr>
+    <tr><td>PlayStation</td><td>Xbox</td><td>Medium</td></tr>
+    <tr><td>Google</td><td>Bing</td><td>Easy</td></tr>
+    <tr><td>TikTok</td><td>Instagram Reels</td><td>Evil</td></tr>
+    <tr><td>Uber</td><td>Lyft</td><td>Evil</td></tr>
+    <tr><td>Laptop</td><td>Tablet</td><td>Medium</td></tr>
     </table>
 
-    <h2>Make your own pairs</h2>
-    <p>Once your group has burned through these, making your own pairs is half the fun. Pick a category everyone knows, then choose two words that would produce identical clues for the first two rounds of hints. If you can describe both words with the same three clues, you've found a great pair.</p>
-    <p>Want to skip the prep entirely? These pairs (and many more) are built into our game - just pass one phone around and play:</p>
-    <a class="cta" href="/">Play the Imposter Game Now</a>
+    <h2>Making your own pairs</h2>
+    <p>When the group has heard these, new pairs are half the fun. Pick a category everyone at the table actually knows. Then choose two words that survive the same three clues. If "you hold it," "it is smaller than a shoe," and "kids use it" all fit both words, you have a pair. If only one of those clues fits both, it is probably an easy pair, which is still the right choice for a first round.</p>
+    <a class="cta" href="/">Play with these words</a>
+    <a class="cta secondary" href="/how-to-play-imposter-game">Read the rules</a>
   </main>
 
   <footer>

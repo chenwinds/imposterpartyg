@@ -4,9 +4,85 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1032381108569032" crossorigin="anonymous"></script>
-  <title>How to Play the Imposter Game - Rules, Variants & Winning Tips</title>
-  <meta name="description" content="How to play impostor (imposter) word game - complete rules for the viral TikTok party game. Setup, turn order, voting, scoring, popular variants like two imposters, and tips to win.">
+  <title>How to Play the Imposter Game on One Phone</title>
+  <meta name="description" content="Rules for the pass-and-play imposter word game: setup, clues, voting, and what happens when the group picks the wrong player. Includes variants and a worked example.">
   <link rel="canonical" href="https://imposterpartyg.com/how-to-play-imposter-game">
+  <meta property="og:site_name" content="Imposter Party Game">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to Play the Imposter Game on One Phone">
+  <meta property="og:description" content="Setup, clues, voting, and win conditions for the pass-and-play imposter word game, plus a worked example.">
+  <meta property="og:url" content="https://imposterpartyg.com/how-to-play-imposter-game">
+  <meta property="og:image" content="https://imposterpartyg.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Imposter Party Game, a free pass-and-play word game on one phone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Play the Imposter Game on One Phone">
+  <meta name="twitter:description" content="Setup, clues, voting, and win conditions for the pass-and-play imposter word game, plus a worked example.">
+  <meta name="twitter:image" content="https://imposterpartyg.com/og-image.png">
+  <meta name="twitter:image:alt" content="Imposter Party Game, a free pass-and-play word game on one phone">
+  <meta name="theme-color" content="#0f1226">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many players do we need?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Three is the minimum: two civilians and one imposter. Five to eight players is the sweet spot. Below four, one vague clue can swing the whole vote. Above ten, the round drags and people forget the early clues. With six or more players the game can deal two imposters."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the imposter know they are the imposter?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not in this version. Every player only sees a word. The imposter's word is related, but nobody gets a label that says imposter or civilian. Figuring out that your word does not match the clues is part of the game."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if we vote out the wrong person?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That player is out, and the game tells you whether they were a civilian or an imposter. If any imposter is still in, and imposters do not yet equal the remaining civilians, everyone left gives another clue and votes again. Civilians win by removing every imposter. Imposters win when their number equals the civilians still playing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if the vote ties?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Revote between the tied players before anyone taps a name. The game does not break the tie for you. If the revote ties as well, give one more clue each and vote again."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can we play without this website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Pick a pair from the word list. Write the civilian word once per civilian and the imposter word once, mix the slips, and deal them face down. Or one person sits out as the moderator and shows each player a word from the generator. The same clue and vote rules apply."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the spelling imposter or impostor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both spellings refer to this party game. This site uses imposter. The rules are the same game people also call Who is the Spy or Undercover."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root { --bg:#0f1226; --card:#1a1f3d; --accent:#ff5d73; --accent2:#4ecdc4; --text:#eef0ff; --muted:#a3a8c9; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -15,16 +91,19 @@
     header { padding:16px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; border-bottom:1px solid rgba(255,255,255,0.08); }
     .logo { font-weight:800; font-size:1.15rem; color:var(--text); text-decoration:none; }
     .logo span { color:var(--accent); }
-    nav a { color:var(--muted); text-decoration:none; margin-left:16px; font-size:0.95rem; }
+    nav { display:flex; flex-wrap:wrap; gap:6px 14px; }
+    nav a { color:var(--muted); text-decoration:none; font-size:0.95rem; }
     nav a:hover { color:var(--text); }
     main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
     h1 { font-size:1.8rem; line-height:1.25; margin:16px 0 8px; }
     h2 { font-size:1.3rem; margin:32px 0 12px; }
+    h3 { font-size:1.05rem; margin:20px 0 8px; }
     p { color:#cfd3f0; margin-bottom:12px; }
     ul, ol { margin:0 0 16px 22px; color:#cfd3f0; }
     li { margin-bottom:6px; }
     .card { background:var(--card); border-radius:14px; padding:20px; margin:16px 0; }
-    .cta { display:inline-block; background:var(--accent); color:#fff; border-radius:10px; padding:14px 28px; font-weight:700; text-decoration:none; margin:16px 0; }
+    .cta { display:inline-block; background:var(--accent); color:#fff; border-radius:10px; padding:14px 28px; font-weight:700; text-decoration:none; margin:16px 8px 16px 0; }
+    .cta.secondary { background:transparent; border:2px solid var(--accent2); color:var(--accent2); }
     .cta:hover { filter:brightness(1.1); }
     footer { border-top:1px solid rgba(255,255,255,0.08); padding:24px 16px; text-align:center; color:var(--muted); font-size:0.9rem; }
     footer a { color:var(--muted); margin:0 8px; }
@@ -35,61 +114,90 @@
     <a class="logo" href="/">Imposter<span>PartyG</span></a>
     <nav>
       <a href="/">Play</a>
+      <a href="/how-to-play-imposter-game" aria-current="page">How to Play</a>
+      <a href="/imposter-game-words">Words</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
     </nav>
   </header>
 
   <main>
-    <h1>How to Play the Imposter Game: Full Rules &amp; Variants</h1>
-    <p>The imposter game (the word-guessing party game all over TikTok, also called "Who is the Spy") takes two minutes to learn and ruins friendships in five. Here's the complete ruleset, plus the variants our own groups keep coming back to. Searching for "how to play impostor"? Same game - both spellings are used, and the rules below cover it played in real life, no app needed.</p>
+    <h1>How to Play the Imposter Game</h1>
+    <p>The imposter game is a word game for people in the same room. Most players receive one secret word. One player receives a different, related word and has to survive a round of clues and a vote. You can learn it in two minutes. These are the rules used by the <a href="/">free pass-and-play game</a> on this site: one phone, no app, no accounts. People also search for it as "impostor" or "Who is the Spy." Same game.</p>
 
-    <h2>The basic rules</h2>
+    <h2>What you need</h2>
+    <ul>
+      <li><strong>3 to 10 people</strong> who can hear each other. Five to eight is where it gets good.</li>
+      <li><strong>One phone</strong> with this page open. A tablet or laptop works if the group can look away between turns.</li>
+      <li><strong>An agreed order.</strong> The game calls people Player 1, Player 2, and so on, in the order you pass the phone. Sit in that order so a vote is obvious.</li>
+    </ul>
+
+    <h2>The two words</h2>
+    <p>At the start of a round the game picks a pair, such as Pancake and Waffle. It shows the same word to every civilian and the other word to each imposter. It never labels you. Your screen only says "Your secret word is" and then the word. Part of the skill, on both sides, is working out whether the group's clues describe your word.</p>
+    <p>With 3 to 5 players there is one imposter. With 6 or more you can choose two imposters before the round starts. If you pick two imposters with fewer than six players, the game drops back to one.</p>
+
+    <h2>Play a round</h2>
     <div class="card">
       <ol>
-        <li><strong>Gather 3-10 players</strong> and one phone. Open the <a href="/">game</a>, pick player count and a category.</li>
-        <li><strong>Pass the phone around.</strong> Each player privately reveals their secret word, memorizes it, hides it, and passes on. Everyone gets the same word - except the imposter(s), who get a slightly different one.</li>
-        <li><strong>Clue round:</strong> Starting from Player 1, each person says one short clue about their word out loud. Never say the word itself. ("It's yellow" - not "It's a banana.")</li>
-        <li><strong>Discuss.</strong> Whose clue didn't fit? Who looked nervous? Who just repeated what someone else said?</li>
-        <li><strong>Vote.</strong> On the count of three, everyone points at a suspect. The player with the most votes is out - reveal whether they were the imposter.</li>
+        <li><strong>Set up.</strong> Enter the player count, choose a category or Random, choose the number of imposters, and press Start Game.</li>
+        <li><strong>Pass and peek.</strong> Hand the phone to Player 1. They tap "Reveal my word," memorize it, tap "Got it - Hide &amp; Pass," and hand it on. Everyone else looks away. Peeking at someone else's word ends the round.</li>
+        <li><strong>Give one clue each.</strong> Starting with Player 1, say one short clue out loud. Do not say the word, spell it, or point at it. "You flip it" is a clue. "It's a pancake" is not.</li>
+        <li><strong>Discuss.</strong> After the last clue, talk. Who hesitated, who echoed the previous player, and whose clue could describe two different words?</li>
+        <li><strong>Vote.</strong> Count to three and point together. Then tap the player who got the most fingers. If two players tie, point again between those two before anyone taps.</li>
       </ol>
     </div>
 
-    <h2>Winning</h2>
+    <h2>After the vote</h2>
+    <p>Eliminating someone does not always end the game. The phone tells you what that player was, then one of three things happens:</p>
     <ul>
-      <li><strong>Civilians win</strong> if the vote catches the imposter.</li>
-      <li><strong>The imposter wins</strong> if they survive the vote. House rule we recommend: a surviving imposter must then guess the civilian word to claim the win - it keeps endgames dramatic.</li>
+      <li><strong>Civilians win</strong> when the vote removes the last imposter.</li>
+      <li><strong>The round continues</strong> when a civilian is removed, or when one imposter is caught but another is still in, as long as imposters are still outnumbered. Everyone left taps Continue and gives one new clue. You do not look at the words again.</li>
+      <li><strong>Imposters win</strong> when their number equals the civilians still in the game. With one imposter, that means the civilians are down to a single player. With two imposters, they win if only two civilians are left.</li>
+    </ul>
+    <p>Play Again deals a new pair and new imposters with the same settings. Change Settings returns to the setup screen.</p>
+
+    <h2>A worked example</h2>
+    <div class="card">
+      <p>Five players, Food &amp; Drink. Mia, Josh, Sam, and Lena are shown Pancake. Priya is shown Waffle. None of them are told which role they have.</p>
+      <p>Mia says "weekend breakfast." Josh says "you flip it." Priya starts with "it has squares," stops, and finishes with "syrup." Sam says "a stack." Lena says "the first one always sticks."</p>
+      <p>"Squares" does not fit a pancake, and the correction made it louder. The group points at Priya. She was the only imposter, so the civilians win and both words are revealed. If they had pointed at Mia instead, Mia would be out, the phone would say she was a civilian, and the other four would each give a new clue before voting again.</p>
+    </div>
+
+    <h2>Giving a clue that helps your team</h2>
+    <ul>
+      <li><strong>If you have the group word,</strong> be specific enough that the other civilians recognize it, and vague enough that the other word still sounds possible. "Kids ask for seconds" is stronger than "it's a yellow fruit," which just hands the answer over.</li>
+      <li><strong>If the clues are not matching your word,</strong> you may be the imposter. Speak a little later when you can. Use what you have heard, stay general, and don't invent a detail you cannot defend.</li>
+      <li><strong>In the discussion,</strong> ask people to say their clue again in three words, or to add one fact they have not used yet. A bluff usually collapses on the second detail. The <a href="/imposter-game-questions">question list</a> is written for this moment.</li>
+      <li><strong>Don't over-defend.</strong> A short "that clue still fits" beats a speech. Speeches sound like cover.</li>
     </ul>
 
-    <h2>Popular variants</h2>
+    <h2>Variants</h2>
+    <p>The steps above are the rules inside the game. These are house rules groups add on top. Agree before you press Start.</p>
     <ul>
-      <li><strong>Two imposters (6+ players):</strong> Built into the game setup. Chaos doubles; so does the arguing.</li>
-      <li><strong>Speed rounds:</strong> 10 seconds per clue, no discussion. Great as a tiebreaker.</li>
-      <li><strong>No-repeat clues:</strong> You can't reuse any clue concept already said. Forces everyone off the generic "it's round" tier of hints.</li>
-      <li><strong>Imposter knows:</strong> Tell the imposter they're the imposter and give them no word at all - they improvise from pure vibes. Brutal and hilarious.</li>
-    </ul>
-
-    <h2>Tips for civilians</h2>
-    <ul>
-      <li>Give clues specific enough to prove you know the word, vague enough that the imposter can't steal the answer. "Kids love it at parties" beats "it's a long yellow fruit."</li>
-      <li>Watch for players who clue last and mirror earlier answers.</li>
-      <li>If someone accuses you, don't panic - over-defending looks guiltier than a weak clue.</li>
-    </ul>
-
-    <h2>Tips for the imposter</h2>
-    <ul>
-      <li>Speak late if you can. Every clue before you is free information.</li>
-      <li>Keep your clue generic but confident. Hesitation is what gets you caught, not vagueness.</li>
-      <li>During discussion, gently steer suspicion onto whoever gave the most specific clue - "that was TOO obvious, like you're covering something."</li>
+      <li><strong>Two imposters.</strong> Already a setup option at six or more players. They are not told about each other, and they may have the same alternate word. Catching one of them does not end the round.</li>
+      <li><strong>Ten-second clues.</strong> No speeches. Useful when the group already knows the game and the last round ran long.</li>
+      <li><strong>No repeated ideas.</strong> You cannot reuse a clue concept someone already said. "Breakfast" is then off the table for everyone else. This punishes echoing.</li>
+      <li><strong>Blank imposter.</strong> Some apps tell the imposter "you are the imposter" and show no word at all. This site does not do that. You can house-rule it by having a moderator, but don't mix it into a normal round without warning people.</li>
+      <li><strong>Guess the word.</strong> Another common house rule says a caught imposter can still win by naming the civilian word. This game does not ask for that guess. Civilians win as soon as the last imposter is voted out. If your group likes the guess, pause before the reveal and let them try.</li>
     </ul>
 
     <h2>Common questions</h2>
-    <p><strong>How many players do we need?</strong> Three minimum, but 5-8 is the sweet spot. Below four, the vote is too easy to rig; above ten, rounds drag.</p>
-    <p><strong>What if the imposter guesses the word from clues?</strong> That's the game working as intended - a good imposter who pieces it together and clutches the vote deserves the win.</p>
-    <p><strong>How do you play the imposter word game in real life?</strong> All you need is one phone: start a round, pass it around so each player peeks at their secret word, then give clues out loud and vote. No cards, no app installs - the rules above are the full game.</p>
-    <p><strong>Where do the words come from?</strong> See our full <a href="/imposter-game-words">imposter game word list</a> - every pair in the game is listed there, ranked by difficulty.</p>
+    <h3>How many players do we need?</h3>
+    <p>Three is the minimum: two civilians and one imposter. Five to eight players is the sweet spot. Below four, one vague clue can swing the whole vote. Above ten, the round drags and people forget the early clues. With six or more players the game can deal two imposters.</p>
+    <h3>Does the imposter know they are the imposter?</h3>
+    <p>Not in this version. Every player only sees a word. The imposter's word is related, but nobody gets a label that says imposter or civilian. Figuring out that your word does not match the clues is part of the game.</p>
+    <h3>What happens if we vote out the wrong person?</h3>
+    <p>That player is out, and the game tells you whether they were a civilian or an imposter. If any imposter is still in, and imposters do not yet equal the remaining civilians, everyone left gives another clue and votes again. Civilians win by removing every imposter. Imposters win when their number equals the civilians still playing.</p>
+    <h3>What if the vote ties?</h3>
+    <p>Revote between the tied players before anyone taps a name. The game does not break the tie for you. If the revote ties as well, give one more clue each and vote again.</p>
+    <h3>Can we play without this website?</h3>
+    <p>Yes. Pick a pair from the <a href="/imposter-game-words">word list</a>. Write the civilian word once per civilian and the imposter word once, mix the slips, and deal them face down. Or one person sits out as the moderator and shows each player a word from the generator. The same clue and vote rules apply.</p>
+    <h3>Is the spelling imposter or impostor?</h3>
+    <p>Both spellings refer to this party game. This site uses imposter. The rules are the same game people also call Who is the Spy or Undercover.</p>
 
-    <a class="cta" href="/">Start a Round Now</a>
+    <p>When the group knows the rules, the words are what make a round funny or obvious. Browse the pairs, or go straight to a game:</p>
+    <a class="cta" href="/">Start a Round</a>
+    <a class="cta secondary" href="/imposter-game-words">Browse Word Pairs</a>
   </main>
 
   <footer>
